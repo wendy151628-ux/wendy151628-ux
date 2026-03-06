@@ -4,8 +4,8 @@
 
 </div>
 
-- 🎓 SKKU statistics  
-- 🎓 SKKU statistics  
+- 🎓 SKKU statistics 학사
+- 🎓 SKKU statistics 석사 (졸업예정)
 
 ---
 
